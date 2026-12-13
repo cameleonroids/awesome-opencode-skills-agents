@@ -1,0 +1,37 @@
+# Dependencies and virtual environments
+node_modules/
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.keystore
+*.jks
+credentials.json
+service-account*.json
+
+# Logs, caches, coverage, and OS artifacts
+*.log
+.cache/
+.coverage
+coverage/
+coverage-ui.json
+.DS_Store
+Thumbs.db
+
+# Local release reports
+FORK_REPORT.md
+SANITIZATION_REPORT.md
